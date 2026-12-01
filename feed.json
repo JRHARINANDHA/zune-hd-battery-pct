@@ -1,0 +1,25 @@
+{
+  "feed_version": 1,
+  "mods": [
+    {
+      "mod_id": "battery-pct",
+      "name": "Battery %",
+      "version": "1.0.1",
+      "author": "JR Hari Nandha",
+      "category": "Utilities",
+      "description": "BETA. Shows live battery percentage under the status-bar battery icon when unplugged, hides it while charging, and logs battery level once a minute. Tested on one Zune HD running firmware 4.5.114.",
+      "experimental": true,
+      "changelog": "1.0.1: Hide the status-bar percentage while charging or on AC power, leaving the stock battery icon. Logging every 60 seconds is unchanged.",
+      "size": 12313,
+      "sha256": "f5c45a4c672df9f2847de5797c63aaf879e524cd5a5c25af9d8a82b0797c41a8",
+      "url": "https://jrharinandha.github.io/zune-hd-battery-pct/mods/battery-pct-1.0.1.zmod",
+      "art_url": "",
+      "uses": [
+        "lyra.gem_add_entry",
+        "lyra.load_module",
+        "lyra.mod_runtime@2",
+        "lyra.spawn_daemon"
+      ]
+    }
+  ]
+}
